@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="16" fill="#0f1b2d"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#d9c3ac" stroke-width="1.2" opacity="0.6"/>
+  <text x="32" y="39.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#f4f1ec" letter-spacing="0.5">МО</text>
+</svg>

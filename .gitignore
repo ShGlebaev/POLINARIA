@@ -1,0 +1,12 @@
+# локальные данные и артефакты — не коммитим
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+src/__pycache__/
+src/static/uploads/*
+!src/static/uploads/.gitkeep
+
+# служебное
+.DS_Store
+*.log

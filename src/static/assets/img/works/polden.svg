@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Кофейня «Полдень» — айдентика">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3ebe0"/>
+      <stop offset="1" stop-color="#e7dac9"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a5a44"/>
+      <stop offset="1" stop-color="#5f3626"/>
+    </linearGradient>
+    <filter id="grain2">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#paper)"/>
+
+  <!-- сетка -->
+  <g stroke="#c9b6a0" stroke-width="1" opacity="0.5">
+    <line x1="300" y1="0" x2="300" y2="750"/>
+    <line x1="600" y1="0" x2="600" y2="750"/>
+    <line x1="900" y1="0" x2="900" y2="750"/>
+    <line x1="0" y1="250" x2="1200" y2="250"/>
+    <line x1="0" y1="500" x2="1200" y2="500"/>
+  </g>
+
+  <!-- знак: солнце в чашке -->
+  <g transform="translate(170 190)">
+    <circle cx="200" cy="150" r="132" fill="none" stroke="#8a5a44" stroke-width="1.4" opacity="0.45"/>
+    <circle cx="200" cy="150" r="96" fill="#8a5a44"/>
+    <path d="M104 150 h192" stroke="#f3ebe0" stroke-width="10"/>
+    <path d="M296 118 a44 44 0 0 1 0 64" fill="none" stroke="#8a5a44" stroke-width="10"/>
+    <g stroke="#d9c3ac" stroke-width="3" opacity="0.85" stroke-linecap="round">
+      <path d="M176 78 q10 -22 0 -42"/>
+      <path d="M208 70 q12 -24 0 -46"/>
+      <path d="M240 78 q10 -22 0 -42"/>
+    </g>
+  </g>
+
+  <!-- стакан -->
+  <g transform="translate(790 120)">
+    <path d="M20 520 L52 110 h236 L300 520 z" fill="#fbf6ee" stroke="#cbb69f" stroke-width="1.2"/>
+    <path d="M52 110 h236 L282 200 H58 z" fill="#8a5a44"/>
+    <path d="M44 260 h252 L290 520 H38 z" fill="#dfd0bd" opacity="0.55"/>
+    <text x="160" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#4a2d22" letter-spacing="2">полдень</text>
+    <text x="160" y="362" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#7d5a49" letter-spacing="4">НСК · С 8 ДО 20</text>
+    <circle cx="160" cy="430" r="46" fill="none" stroke="#8a5a44" stroke-width="1.4"/>
+    <path d="M120 430 h80" stroke="#8a5a44" stroke-width="6"/>
+    <path d="M200 414 a20 20 0 0 1 0 32" fill="none" stroke="#8a5a44" stroke-width="6"/>
+  </g>
+
+  <!-- типографика -->
+  <g transform="translate(560 470)">
+    <text x="0" y="0" font-family="Georgia, serif" font-size="66" fill="#3b2419" letter-spacing="-1">Кофейня «Полдень»</text>
+    <text x="0" y="42" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#7d5a49" letter-spacing="3.4">БРЕНДИНГ · УПАКОВКА · ВЫВЕСКА · 2025</text>
+  </g>
+
+  <!-- палитра -->
+  <g transform="translate(84 620)">
+    <circle cx="0" cy="0" r="18" fill="#8a5a44"/>
+    <circle cx="44" cy="0" r="18" fill="#d9c3ac"/>
+    <circle cx="88" cy="0" r="18" fill="#3b2419"/>
+    <circle cx="132" cy="0" r="18" fill="#f3ebe0" stroke="#c9b6a0"/>
+    <text x="172" y="6" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#7d5a49" letter-spacing="2">CLAY / SAND / INK / PAPER</text>
+  </g>
+
+  <rect width="1200" height="750" fill="#f3ebe0" opacity="0.05" filter="url(#grain2)"/>
+</svg>

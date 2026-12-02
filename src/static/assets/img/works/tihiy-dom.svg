@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Книжная серия «Тихий дом» — обложки">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe9df"/>
+      <stop offset="1" stop-color="#e2d8c9"/>
+    </linearGradient>
+    <filter id="tgrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#tbg)"/>
+
+  <text x="70" y="96" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8a7f70" letter-spacing="3.6">КНИЖНАЯ СЕРИЯ · ИЗДАТЕЛЬСТВО «ТИХИЙ ДОМ»</text>
+
+  <!-- книга 1 -->
+  <g transform="translate(90 150)">
+    <rect width="230" height="330" rx="4" fill="#25313f"/>
+    <rect x="18" y="18" width="194" height="294" fill="none" stroke="#8fa3bb" stroke-width="0.8" opacity="0.5"/>
+    <circle cx="115" cy="140" r="62" fill="none" stroke="#d9c3ac" stroke-width="1.2"/>
+    <path d="M53 140 h124" stroke="#d9c3ac" stroke-width="5"/>
+    <text x="115" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="31" fill="#f2ece2">Тихий дом</text>
+    <text x="115" y="274" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#d9c3ac">медленная жизнь</text>
+    <text x="115" y="300" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#8fa3bb" letter-spacing="2.6">ТОМ I · 2024</text>
+  </g>
+
+  <!-- книга 2 -->
+  <g transform="translate(346 138)">
+    <rect width="230" height="342" rx="4" fill="#f7f2e9"/>
+    <rect x="18" y="18" width="194" height="306" fill="none" stroke="#c9b6a0" stroke-width="0.8"/>
+    <g stroke="#8a5a44" stroke-width="1.1" opacity="0.8">
+      <path d="M45 96 h140"/><path d="M45 112 h140"/><path d="M45 128 h140"/>
+      <path d="M45 176 h140"/><path d="M45 192 h140"/>
+    </g>
+    <circle cx="170" cy="150" r="13" fill="#8a5a44"/>
+    <text x="115" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#2a2a26">Тихий дом</text>
+    <text x="115" y="276" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#8a5a44">порядок вещей</text>
+    <text x="115" y="302" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#8a7f70" letter-spacing="2.6">ТОМ II · 2024</text>
+  </g>
+
+  <!-- книга 3 -->
+  <g transform="translate(672 152)">
+    <rect width="230" height="326" rx="4" fill="#8a5a44"/>
+    <rect x="18" y="18" width="194" height="290" fill="none" stroke="#efdcc9" stroke-width="0.8" opacity="0.55"/>
+    <g fill="none" stroke="#f4e6d6" stroke-width="1.2">
+      <path d="M40 210 q40 -70 75 -20 t75 -34"/>
+      <path d="M40 232 q40 -70 75 -20 t75 -34"/>
+    </g>
+    <text x="115" y="96" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#f4e6d6" letter-spacing="3.4">СБОРНИК</text>
+    <text x="115" y="272" text-anchor="middle" font-family="Georgia, serif" font-size="29" fill="#fdf6ed">Тихий дом</text>
+    <text x="115" y="296" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#efdcc9" letter-spacing="2.6">ТОМ III · 2024</text>
+  </g>
+
+  <!-- описание -->
+  <g transform="translate(90 542)">
+    <line x1="0" y1="0" x2="960" y2="0" stroke="#c9b6a0"/>
+    <text x="0" y="40" font-family="Georgia, serif" font-size="26" fill="#2a2a26">Обложки и внутренние блоки для серии нон-фикшн</text>
+    <text x="0" y="70" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#7d7264" letter-spacing="0.4">Модульная сетка 12×18 · два шрифта · три цвета · четыре книги</text>
+  </g>
+
+  <rect width="1200" height="750" fill="#efe9df" opacity="0.06" filter="url(#tgrain)"/>
+</svg>

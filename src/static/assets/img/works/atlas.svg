@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Atlas — дашборд аналитики">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f5f1"/>
+      <stop offset="1" stop-color="#e9e5dd"/>
+    </linearGradient>
+    <linearGradient id="aclay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a06a4e"/>
+      <stop offset="1" stop-color="#7a4630"/>
+    </linearGradient>
+    <filter id="agrain">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#abg)"/>
+
+  <!-- браузер -->
+  <g transform="translate(60 60)">
+    <rect x="0" y="0" width="1080" height="630" rx="16" fill="#fdfbf8" stroke="#d8d1c5" stroke-width="1.2"/>
+    <rect x="0" y="0" width="1080" height="46" rx="16" fill="#f1ece4"/>
+    <rect x="0" y="30" width="1080" height="16" fill="#f1ece4"/>
+    <circle cx="26" cy="23" r="6" fill="#cf7a65"/>
+    <circle cx="46" cy="23" r="6" fill="#d9bf8a"/>
+    <circle cx="66" cy="23" r="6" fill="#a8b9a4"/>
+    <rect x="96" y="12" width="300" height="22" rx="11" fill="#fff" stroke="#e2dbd0"/>
+    <text x="110" y="27" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9a9084">atlas.agency/overview</text>
+
+    <!-- сайдбар -->
+    <rect x="0" y="46" width="210" height="584" fill="#f6f2ea"/>
+    <text x="24" y="88" font-family="Georgia, serif" font-size="22" fill="#2a3140">Atlas</text>
+    <g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#7c766c">
+      <rect x="16" y="112" width="178" height="30" rx="8" fill="#e6ded1"/>
+      <text x="34" y="131" fill="#3a3a36">Обзор</text>
+      <text x="34" y="166">Кампании</text>
+      <text x="34" y="200">Креативы</text>
+      <text x="34" y="234">Отчёты</text>
+      <text x="34" y="268">Настройки</text>
+    </g>
+    <line x1="210" y1="46" x2="210" y2="630" stroke="#e6ded1"/>
+    <text x="24" y="580" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#9a9084" letter-spacing="1.5">6 КОМАНД ОНЛАЙН</text>
+    <circle cx="32" cy="602" r="7" fill="#a8b9a4"/>
+
+    <!-- заголовок -->
+    <text x="248" y="104" font-family="Georgia, serif" font-size="30" fill="#232936">Обзор агентства</text>
+    <text x="248" y="130" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8b847a">1 — 30 июня · все клиенты</text>
+    <rect x="800" y="80" width="146" height="34" rx="17" fill="#8a5a44"/>
+    <text x="873" y="102" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fdf8f1">Экспорт отчёта</text>
+    <rect x="958" y="80" width="86" height="34" rx="17" fill="#fdfbf8" stroke="#d8d1c5"/>
+    <text x="1001" y="102" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5c574f">Июнь</text>
+
+    <!-- карточки метрик -->
+    <g transform="translate(248 160)">
+      <rect width="240" height="104" rx="12" fill="#fff" stroke="#e6ded1"/>
+      <text x="18" y="30" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8b847a" letter-spacing="1.4">ОБОРОТ</text>
+      <text x="18" y="66" font-family="Georgia, serif" font-size="28" fill="#232936">4,82 млн ₽</text>
+      <text x="18" y="88" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5f7c58">↗ 18,4% к маю</text>
+    </g>
+    <g transform="translate(504 160)">
+      <rect width="240" height="104" rx="12" fill="#fff" stroke="#e6ded1"/>
+      <text x="18" y="30" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8b847a" letter-spacing="1.4">ЗАЯВКИ</text>
+      <text x="18" y="66" font-family="Georgia, serif" font-size="28" fill="#232936">1 264</text>
+      <text x="18" y="88" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#b3402f">↘ 3,1% к маю</text>
+    </g>
+    <g transform="translate(760 160)">
+      <rect width="240" height="104" rx="12" fill="#152537"/>
+      <text x="18" y="30" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#a9b6c6" letter-spacing="1.4">СРЕДНИЙ ЧЕК</text>
+      <text x="18" y="66" font-family="Georgia, serif" font-size="28" fill="#f2ece2">18 400 ₽</text>
+      <text x="18" y="88" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#c98d63">↗ 6,2% к маю</text>
+    </g>
+
+    <!-- большой график -->
+    <g transform="translate(248 288)">
+      <rect width="496" height="300" rx="12" fill="#fff" stroke="#e6ded1"/>
+      <text x="20" y="30" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5c574f">Динамика оборота</text>
+      <g stroke="#ede7dc">
+        <line x1="20" y1="80" x2="476" y2="80"/>
+        <line x1="20" y1="130" x2="476" y2="130"/>
+        <line x1="20" y1="180" x2="476" y2="180"/>
+        <line x1="20" y1="230" x2="476" y2="230"/>
+      </g>
+      <path d="M28 232 L84 214 L140 222 L196 176 L252 186 L308 142 L364 150 L420 104 L468 88"
+            fill="none" stroke="url(#aclay)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M28 232 L84 214 L140 222 L196 176 L252 186 L308 142 L364 150 L420 104 L468 88 L468 252 L28 252 Z"
+            fill="#8a5a44" opacity="0.07"/>
+      <g fill="#8a5a44">
+        <circle cx="196" cy="176" r="4"/><circle cx="308" cy="142" r="4"/><circle cx="468" cy="88" r="5"/>
+      </g>
+      <rect x="404" y="66" width="72" height="22" rx="6" fill="#8a5a44"/>
+      <text x="440" y="81" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#fff">4,82 млн</text>
+      <g font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#a29a8f">
+        <text x="28" y="276">1 июн</text><text x="140" y="276">10</text>
+        <text x="252" y="276">20</text><text x="364" y="276">30</text>
+      </g>
+    </g>
+
+    <!-- таблица клиентов -->
+    <g transform="translate(768 288)">
+      <rect width="240" height="300" rx="12" fill="#fff" stroke="#e6ded1"/>
+      <text x="18" y="30" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5c574f">Клиенты</text>
+      <g font-family="Helvetica, Arial, sans-serif" font-size="10">
+        <circle cx="30" cy="62" r="10" fill="#d9c3ac"/><text x="48" y="66" fill="#3a3a36">Полдень</text><text x="222" y="66" text-anchor="end" fill="#7c766c">84</text>
+        <circle cx="30" cy="100" r="10" fill="#b9cabf"/><text x="48" y="104" fill="#3a3a36">Terra</text><text x="222" y="104" text-anchor="end" fill="#7c766c">71</text>
+        <circle cx="30" cy="138" r="10" fill="#c9a08a"/><text x="48" y="142" fill="#3a3a36">ACT</text><text x="222" y="142" text-anchor="end" fill="#7c766c">56</text>
+        <circle cx="30" cy="176" r="10" fill="#a9b6c6"/><text x="48" y="180" fill="#3a3a36">Круг</text><text x="222" y="180" text-anchor="end" fill="#7c766c">42</text>
+      </g>
+      <line x1="18" y1="204" x2="222" y2="204" stroke="#ede7dc"/>
+      <text x="18" y="230" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8b847a">Новых за месяц</text>
+      <g transform="translate(18 244)">
+        <rect width="46" height="8" rx="4" fill="#e6ded1"/><rect width="34" height="8" rx="4" fill="#8a5a44"/>
+      </g>
+      <text x="18" y="276" font-family="Georgia, serif" font-size="20" fill="#232936">+12 клиентов</text>
+    </g>
+
+    <!-- нижняя полоса -->
+    <g transform="translate(248 604)">
+      <rect width="760" height="0" fill="none"/>
+    </g>
+  </g>
+
+  <rect width="1200" height="750" fill="#f7f5f1" opacity="0.05" filter="url(#agrain)"/>
+</svg>

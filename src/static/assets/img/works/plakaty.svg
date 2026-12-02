@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Серия плакатов «Форма и шум»">
+  <defs>
+    <clipPath id="p1"><rect x="60" y="80" width="300" height="420"/></clipPath>
+    <clipPath id="p2"><rect x="390" y="80" width="300" height="420"/></clipPath>
+    <clipPath id="p3"><rect x="720" y="80" width="300" height="420"/></clipPath>
+    <filter id="pgrain">
+      <feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="4"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+      <feBlend in2="SourceGraphic" mode="overlay"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="#1a2330"/>
+
+  <!-- плакат 1: дуги -->
+  <g clip-path="url(#p1)">
+    <rect x="60" y="80" width="300" height="420" fill="#efe6d9"/>
+    <g fill="none" stroke="#8a5a44" stroke-width="26">
+      <circle cx="210" cy="290" r="130"/>
+    </g>
+    <circle cx="210" cy="290" r="70" fill="#1a2330"/>
+    <rect x="60" y="420" width="300" height="80" fill="#8a5a44"/>
+    <text x="78" y="152" font-family="Georgia, serif" font-size="30" fill="#1a2330">01</text>
+    <text x="78" y="480" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#efe6d9" letter-spacing="4">ФОРМА</text>
+  </g>
+
+  <!-- плакат 2: сетка -->
+  <g clip-path="url(#p2)">
+    <rect x="390" y="80" width="300" height="420" fill="#8a5a44"/>
+    <g stroke="#f4e6d6" stroke-width="1.2" opacity="0.55">
+      <line x1="390" y1="150" x2="690" y2="150"/><line x1="390" y1="220" x2="690" y2="220"/>
+      <line x1="390" y1="290" x2="690" y2="290"/><line x1="390" y1="360" x2="690" y2="360"/>
+      <line x1="390" y1="430" x2="690" y2="430"/>
+      <line x1="460" y1="80" x2="460" y2="500"/><line x1="530" y1="80" x2="530" y2="500"/>
+      <line x1="600" y1="80" x2="600" y2="500"/>
+    </g>
+    <circle cx="540" cy="255" r="92" fill="#efe6d9"/>
+    <circle cx="540" cy="255" r="34" fill="#1a2330"/>
+    <text x="408" y="142" font-family="Georgia, serif" font-size="30" fill="#f4e6d6">02</text>
+    <text x="408" y="478" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#f4e6d6" letter-spacing="4">РИТМ</text>
+  </g>
+
+  <!-- плакат 3: типографика -->
+  <g clip-path="url(#p3)">
+    <rect x="720" y="80" width="300" height="420" fill="#1a2330"/>
+    <rect x="720" y="80" width="300" height="420" fill="none" stroke="#efe6d9" stroke-width="1" opacity="0.5"/>
+    <text x="744" y="196" font-family="Georgia, serif" font-size="86" fill="#efe6d9">Ти</text>
+    <text x="744" y="286" font-family="Georgia, serif" font-size="86" font-style="italic" fill="#8a5a44">хо</text>
+    <text x="744" y="376" font-family="Georgia, serif" font-size="86" fill="#efe6d9">сть</text>
+    <text x="744" y="460" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8fa3bb" letter-spacing="4">03 · ШУМ</text>
+  </g>
+
+  <!-- подписи -->
+  <text x="60" y="566" font-family="Georgia, serif" font-size="38" fill="#efe6d9">Форма и шум</text>
+  <text x="60" y="600" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8fa3bb" letter-spacing="3">СЕРИЯ ПЛАКАТОВ · ЭКСПЕРИМЕНТ · 2023</text>
+  <text x="1140" y="600" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8fa3bb" letter-spacing="1.4">A2 · RISO · 3 COLORS</text>
+
+  <rect width="1200" height="750" fill="#1a2330" opacity="0.08" filter="url(#pgrain)"/>
+</svg>
