@@ -1,0 +1,22 @@
+# Render Blueprint — автоматическое развёртывание сайта-портфолио
+# Создание: Render → New → Blueprint → указать этот репозиторий
+services:
+  - type: web
+    name: portfolio-polina
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 -u src/server.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.5"
+      # Задайте свой пароль ДО первого деплоя (иначе останется демо-пароль orlova2026)
+      - key: ADMIN_PASSWORD
+        sync: false
+      # Для платного тарифа с persistent disk раскомментируйте:
+      # - key: PORTFOLIO_DB
+      #   value: /opt/render/project/data/portfolio.db
+    # Для сохранности данных (заявки, настройки, загруженные фото)
+    # на платном тарифе добавьте диск в настройках сервиса:
+    #   Mount Path: /opt/render/project/data
