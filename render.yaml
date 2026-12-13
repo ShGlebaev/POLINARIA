@@ -16,7 +16,7 @@ services:
         sync: false
       # Для платного тарифа с persistent disk раскомментируйте:
       # - key: PORTFOLIO_DB
-      #   value: /opt/render/project/data/portfolio.db
+      #   value: /opt/render/project/src/data/portfolio.db
     # Для сохранности данных (заявки, настройки, загруженные фото)
     # на платном тарифе добавьте диск в настройках сервиса:
-    #   Mount Path: /opt/render/project/data
+    #   Mount Path: /opt/render/project/src/data
